@@ -1,0 +1,5 @@
+# Files Git should never track
+.env
+__pycache__/
+.ipynb_checkpoints/
+~$*.xlsx
